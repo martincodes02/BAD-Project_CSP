@@ -11,7 +11,8 @@ SECRET_KEY = 'django-insecure-)^nl)2lz35l1dps7fqcyw^a4$2my(bm8-b#kqvd^83mn+^6)&+
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '0.0.0.0']
+#ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '0.0.0.0']
+ALLOWED_HOSTS = ['*']
 #put ip v4 address, shold be connected to the same wifi network, python m 0.0.0.0:8000
 
 # Application definition
@@ -162,3 +163,7 @@ LOGIN_REDIRECT_URL = 'sales_db'
 LOGOUT_REDIRECT_URL = 'login'
 
 SESSION_COOKIE_NAME = 'badproject_session'
+
+CSRF_TRUSTED_ORIGINS = [
+    'https://*.onrender.com',
+]
