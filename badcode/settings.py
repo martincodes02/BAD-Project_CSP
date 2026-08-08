@@ -168,5 +168,5 @@ LOGOUT_REDIRECT_URL = 'login'
 SESSION_COOKIE_NAME = 'badproject_session'
 
 CSRF_TRUSTED_ORIGINS = [
-    'https://*.onrender.com',
+    'https://bad-project-cspdemo.onrender.com',
 ]
